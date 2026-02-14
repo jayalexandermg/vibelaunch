@@ -1,0 +1,6 @@
+{
+  "name": "cli-tool",
+  "displayName": "CLI Tool",
+  "description": "Node.js + TypeScript + Commander.js + Inquirer.js",
+  "stack": ["Node.js", "TypeScript", "Commander.js", "Inquirer.js"]
+}

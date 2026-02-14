@@ -1,0 +1,6 @@
+{
+  "name": "api-server",
+  "displayName": "API Server",
+  "description": "Express 4 + TypeScript + Prisma + SQLite",
+  "stack": ["Express 4", "TypeScript", "Prisma", "SQLite"]
+}

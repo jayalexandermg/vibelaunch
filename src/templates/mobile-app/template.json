@@ -1,0 +1,6 @@
+{
+  "name": "mobile-app",
+  "displayName": "Mobile App",
+  "description": "React Native + Expo SDK 50 + TypeScript + expo-router",
+  "stack": ["React Native", "Expo SDK 50", "TypeScript", "expo-router", "expo-sqlite"]
+}

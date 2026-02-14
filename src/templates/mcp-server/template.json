@@ -1,0 +1,6 @@
+{
+  "name": "mcp-server",
+  "displayName": "MCP Server",
+  "description": "TypeScript + @modelcontextprotocol/sdk",
+  "stack": ["TypeScript", "MCP SDK", "Zod"]
+}

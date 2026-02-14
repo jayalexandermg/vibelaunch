@@ -1,0 +1,6 @@
+{
+  "name": "web-app",
+  "displayName": "Web App",
+  "description": "Next.js 14 + TypeScript + Tailwind CSS + Prisma + SQLite",
+  "stack": ["Next.js 14", "TypeScript", "Tailwind CSS 3", "Prisma", "SQLite"]
+}

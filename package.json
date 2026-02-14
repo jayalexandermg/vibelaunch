@@ -1,0 +1,30 @@
+{
+  "name": "vibelaunch",
+  "version": "1.0.0",
+  "description": "Turn a plain English project description into a ready-to-code dev environment",
+  "type": "module",
+  "bin": {
+    "vibelaunch": "./dist/bin/vibelaunch.js"
+  },
+  "scripts": {
+    "dev": "tsx bin/vibelaunch.ts",
+    "build": "tsc",
+    "start": "node dist/bin/vibelaunch.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["cli", "scaffolding", "developer-tools", "ai"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "25.2.3",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "0.74.0",
+    "chalk": "5.6.2",
+    "commander": "14.0.3",
+    "inquirer": "13.2.2",
+    "ora": "9.3.0"
+  }
+}

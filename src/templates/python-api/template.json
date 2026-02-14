@@ -1,0 +1,6 @@
+{
+  "name": "python-api",
+  "displayName": "Python API",
+  "description": "FastAPI + Python 3.11+ + SQLAlchemy + SQLite + Pydantic",
+  "stack": ["FastAPI", "Python 3.11+", "SQLAlchemy", "SQLite", "Pydantic"]
+}
