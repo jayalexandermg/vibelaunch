@@ -59,7 +59,7 @@ Every scaffolded project includes:
 ## Development
 
 ```bash
-git clone https://github.com/your-username/vibelaunch.git
+git clone https://github.com/jayalexandermg/vibelaunch.git
 cd vibelaunch
 npm install
 npx tsx bin/vibelaunch.ts init
